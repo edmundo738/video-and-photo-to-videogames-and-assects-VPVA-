@@ -1,0 +1,26 @@
+{
+  "zone_id": "02-entrada-e-sala-estar-piso-branco",
+  "title": "Interior — Entrada, Piso Branco e Área TV/Router",
+  "unit": "meters",
+  "status": "pending_physical_measurement",
+  "measurements": [
+    {
+      "id": "door_width_m",
+      "label": "Largura da porta metálica de entrada",
+      "unit": "m",
+      "value": null
+    },
+    {
+      "id": "room_width_m",
+      "label": "Largura da divisão (parede a parede)",
+      "unit": "m",
+      "value": null
+    },
+    {
+      "id": "tile_size_m",
+      "label": "Lado do azulejo do pavimento",
+      "unit": "m",
+      "value": null
+    }
+  ]
+}

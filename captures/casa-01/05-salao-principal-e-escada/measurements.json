@@ -1,0 +1,26 @@
+{
+  "zone_id": "05-salao-principal-e-escada",
+  "title": "Interior — Salão Principal em Betão e Escada",
+  "unit": "meters",
+  "status": "pending_physical_measurement",
+  "measurements": [
+    {
+      "id": "pillar_width_m",
+      "label": "Largura da face do pilar central",
+      "unit": "m",
+      "value": null
+    },
+    {
+      "id": "hall_length_m",
+      "label": "Comprimento total do salão",
+      "unit": "m",
+      "value": null
+    },
+    {
+      "id": "main_door_width_m",
+      "label": "Largura da porta principal do salão",
+      "unit": "m",
+      "value": null
+    }
+  ]
+}

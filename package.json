@@ -1,0 +1,13 @@
+{
+  "name": "vpva",
+  "version": "0.1.0",
+  "private": true,
+  "description": "VPVA — Video, Photo & Audio to Virtual Assets: real-world digital reconstruction and interactive 3D validation platform.",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

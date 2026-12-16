@@ -1,0 +1,2226 @@
+{
+  "dataset_id": "casa-01",
+  "capture_date": "2026-12-16",
+  "resolution": "1080x1920",
+  "unit": "meters",
+  "summary": {
+    "total_raw_photos": 373,
+    "kept_photos": 294,
+    "discarded_photos": 79,
+    "total_videos": 10
+  },
+  "zones": {
+    "01-quintal-jardim-e-laje": {
+      "title": "Quintal — Jardim, Laje de Betão e Muro",
+      "environment": "outdoor",
+      "description": "Área exterior inicial com laje de betão, plantas (bananeira, espada-de-são-jorge) e muro envolvente.",
+      "reconstruction_photos_count": 10,
+      "reference_photos_count": 2,
+      "videos_count": 1,
+      "reconstruction_photos": [
+        {
+          "file": "photos/IMG_20261216_155837.jpg",
+          "grad": 15.29,
+          "std": 64.86,
+          "mean": 128.2,
+          "bytes": 602009
+        },
+        {
+          "file": "photos/IMG_20261216_155839.jpg",
+          "grad": 17.82,
+          "std": 69.74,
+          "mean": 128.3,
+          "bytes": 705106
+        },
+        {
+          "file": "photos/IMG_20261216_155843.jpg",
+          "grad": 22.18,
+          "std": 68.29,
+          "mean": 118.9,
+          "bytes": 719352
+        },
+        {
+          "file": "photos/IMG_20261216_155846.jpg",
+          "grad": 27.74,
+          "std": 52.37,
+          "mean": 91.8,
+          "bytes": 961164
+        },
+        {
+          "file": "photos/IMG_20261216_155847.jpg",
+          "grad": 17.01,
+          "std": 62.48,
+          "mean": 96.9,
+          "bytes": 735495
+        },
+        {
+          "file": "photos/IMG_20261216_155848.jpg",
+          "grad": 16.74,
+          "std": 70.8,
+          "mean": 85.3,
+          "bytes": 683246
+        },
+        {
+          "file": "photos/IMG_20261216_155849.jpg",
+          "grad": 13.52,
+          "std": 41.07,
+          "mean": 130.3,
+          "bytes": 630872
+        },
+        {
+          "file": "photos/IMG_20261216_155850.jpg",
+          "grad": 14.23,
+          "std": 54.92,
+          "mean": 128.6,
+          "bytes": 647334
+        },
+        {
+          "file": "photos/IMG_20261216_155852.jpg",
+          "grad": 14.75,
+          "std": 42.32,
+          "mean": 131.1,
+          "bytes": 665393
+        },
+        {
+          "file": "photos/IMG_20261216_155853.jpg",
+          "grad": 21.34,
+          "std": 59.28,
+          "mean": 143.3,
+          "bytes": 678009
+        }
+      ],
+      "reference_photos": [
+        {
+          "file": "reference/IMG_20261216_155841.jpg",
+          "grad": 22.04,
+          "std": 87.84,
+          "mean": 140.5,
+          "bytes": 653983
+        },
+        {
+          "file": "reference/IMG_20261216_155846_1.jpg",
+          "grad": 23.13,
+          "std": 57.38,
+          "mean": 117.0,
+          "bytes": 874915
+        }
+      ],
+      "videos": [
+        {
+          "file": "videos/VID_20261216_155855.mp4",
+          "bytes": 85186686,
+          "mib": 81.24,
+          "duration_sec": 42.2,
+          "lfs": true
+        }
+      ]
+    },
+    "02-entrada-e-sala-estar-piso-branco": {
+      "title": "Interior — Entrada, Piso Branco e Área TV/Router",
+      "environment": "indoor",
+      "description": "Zona interior com piso cerâmico branco, portas metálicas exteriores, janela de parede, arca rosa com portátil/router, cadeiras e TV de parede.",
+      "reconstruction_photos_count": 29,
+      "reference_photos_count": 3,
+      "videos_count": 1,
+      "reconstruction_photos": [
+        {
+          "file": "photos/IMG_20261216_155906.jpg",
+          "grad": 12.85,
+          "std": 79.99,
+          "mean": 132.7,
+          "bytes": 631312
+        },
+        {
+          "file": "photos/IMG_20261216_155908.jpg",
+          "grad": 12.77,
+          "std": 82.07,
+          "mean": 122.8,
+          "bytes": 512331
+        },
+        {
+          "file": "photos/IMG_20261216_155910.jpg",
+          "grad": 2.57,
+          "std": 31.34,
+          "mean": 110.2,
+          "bytes": 458688
+        },
+        {
+          "file": "photos/IMG_20261216_155912.jpg",
+          "grad": 3.64,
+          "std": 67.59,
+          "mean": 151.3,
+          "bytes": 441609
+        },
+        {
+          "file": "photos/IMG_20261216_155913.jpg",
+          "grad": 6.75,
+          "std": 48.68,
+          "mean": 118.5,
+          "bytes": 481095
+        },
+        {
+          "file": "photos/IMG_20261216_155914.jpg",
+          "grad": 9.88,
+          "std": 50.24,
+          "mean": 134.0,
+          "bytes": 538869
+        },
+        {
+          "file": "photos/IMG_20261216_155914_1.jpg",
+          "grad": 5.16,
+          "std": 52.38,
+          "mean": 131.7,
+          "bytes": 461957
+        },
+        {
+          "file": "photos/IMG_20261216_155917.jpg",
+          "grad": 10.15,
+          "std": 70.43,
+          "mean": 131.3,
+          "bytes": 533290
+        },
+        {
+          "file": "photos/IMG_20261216_155918.jpg",
+          "grad": 15.9,
+          "std": 65.82,
+          "mean": 137.8,
+          "bytes": 625443
+        },
+        {
+          "file": "photos/IMG_20261216_155919.jpg",
+          "grad": 13.49,
+          "std": 65.91,
+          "mean": 132.3,
+          "bytes": 571751
+        },
+        {
+          "file": "photos/IMG_20261216_155922.jpg",
+          "grad": 4.37,
+          "std": 45.91,
+          "mean": 148.7,
+          "bytes": 478505
+        },
+        {
+          "file": "photos/IMG_20261216_155923.jpg",
+          "grad": 4.83,
+          "std": 38.16,
+          "mean": 147.4,
+          "bytes": 501364
+        },
+        {
+          "file": "photos/IMG_20261216_155923_1.jpg",
+          "grad": 6.53,
+          "std": 40.79,
+          "mean": 133.1,
+          "bytes": 541515
+        },
+        {
+          "file": "photos/IMG_20261216_155924.jpg",
+          "grad": 5.8,
+          "std": 33.41,
+          "mean": 126.6,
+          "bytes": 561477
+        },
+        {
+          "file": "photos/IMG_20261216_155925.jpg",
+          "grad": 6.12,
+          "std": 33.44,
+          "mean": 131.1,
+          "bytes": 563780
+        },
+        {
+          "file": "photos/IMG_20261216_155926.jpg",
+          "grad": 5.72,
+          "std": 31.1,
+          "mean": 133.0,
+          "bytes": 561237
+        },
+        {
+          "file": "photos/IMG_20261216_155926_1.jpg",
+          "grad": 6.88,
+          "std": 31.53,
+          "mean": 136.6,
+          "bytes": 543243
+        },
+        {
+          "file": "photos/IMG_20261216_155927.jpg",
+          "grad": 4.52,
+          "std": 27.44,
+          "mean": 140.5,
+          "bytes": 502007
+        },
+        {
+          "file": "photos/IMG_20261216_155928_1.jpg",
+          "grad": 3.9,
+          "std": 82.79,
+          "mean": 92.3,
+          "bytes": 499271
+        },
+        {
+          "file": "photos/IMG_20261216_155929_1.jpg",
+          "grad": 3.51,
+          "std": 48.22,
+          "mean": 106.8,
+          "bytes": 645272
+        },
+        {
+          "file": "photos/IMG_20261216_160837.jpg",
+          "grad": 4.52,
+          "std": 53.8,
+          "mean": 152.3,
+          "bytes": 528863
+        },
+        {
+          "file": "photos/IMG_20261216_160838.jpg",
+          "grad": 3.64,
+          "std": 28.3,
+          "mean": 144.9,
+          "bytes": 535507
+        },
+        {
+          "file": "photos/IMG_20261216_160838_1.jpg",
+          "grad": 4.66,
+          "std": 23.11,
+          "mean": 131.7,
+          "bytes": 571068
+        },
+        {
+          "file": "photos/IMG_20261216_160839.jpg",
+          "grad": 3.98,
+          "std": 26.32,
+          "mean": 132.1,
+          "bytes": 583406
+        },
+        {
+          "file": "photos/IMG_20261216_160844.jpg",
+          "grad": 4.88,
+          "std": 26.78,
+          "mean": 143.7,
+          "bytes": 537923
+        },
+        {
+          "file": "photos/IMG_20261216_160846.jpg",
+          "grad": 3.49,
+          "std": 26.23,
+          "mean": 134.3,
+          "bytes": 525332
+        },
+        {
+          "file": "photos/IMG_20261216_160853.jpg",
+          "grad": 5.78,
+          "std": 37.26,
+          "mean": 130.4,
+          "bytes": 578648
+        },
+        {
+          "file": "photos/IMG_20261216_160855.jpg",
+          "grad": 9.51,
+          "std": 53.24,
+          "mean": 118.3,
+          "bytes": 563535
+        },
+        {
+          "file": "photos/IMG_20261216_160857.jpg",
+          "grad": 4.05,
+          "std": 35.67,
+          "mean": 132.1,
+          "bytes": 559021
+        }
+      ],
+      "reference_photos": [
+        {
+          "file": "reference/IMG_20261216_155909.jpg",
+          "grad": 6.37,
+          "std": 66.02,
+          "mean": 100.7,
+          "bytes": 485185
+        },
+        {
+          "file": "reference/IMG_20261216_155920.jpg",
+          "grad": 10.64,
+          "std": 64.67,
+          "mean": 123.2,
+          "bytes": 536407
+        },
+        {
+          "file": "reference/IMG_20261216_160849.jpg",
+          "grad": 6.29,
+          "std": 35.89,
+          "mean": 154.6,
+          "bytes": 528238
+        }
+      ],
+      "videos": [
+        {
+          "file": "videos/VID_20261216_160858.mp4",
+          "bytes": 88176456,
+          "mib": 84.09,
+          "duration_sec": 52.9,
+          "lfs": true
+        }
+      ]
+    },
+    "03-quarto-e-wc-azulejos-geometricos": {
+      "title": "Interior — Quarto / Divisão de Azulejos Geométricos",
+      "environment": "indoor",
+      "description": "Divisão interior revestida com azulejos geométricos cinza/branco, cama, janela translúcida e transição de corredor.",
+      "reconstruction_photos_count": 73,
+      "reference_photos_count": 6,
+      "videos_count": 1,
+      "reconstruction_photos": [
+        {
+          "file": "photos/IMG_20261216_155930_1.jpg",
+          "grad": 3.37,
+          "std": 29.17,
+          "mean": 71.2,
+          "bytes": 744078
+        },
+        {
+          "file": "photos/IMG_20261216_155931.jpg",
+          "grad": 3.41,
+          "std": 27.57,
+          "mean": 67.7,
+          "bytes": 737802
+        },
+        {
+          "file": "photos/IMG_20261216_155932_1.jpg",
+          "grad": 5.4,
+          "std": 45.28,
+          "mean": 89.2,
+          "bytes": 600369
+        },
+        {
+          "file": "photos/IMG_20261216_155936_1.jpg",
+          "grad": 3.65,
+          "std": 36.01,
+          "mean": 103.6,
+          "bytes": 701709
+        },
+        {
+          "file": "photos/IMG_20261216_155937.jpg",
+          "grad": 3.3,
+          "std": 31.94,
+          "mean": 123.1,
+          "bytes": 659978
+        },
+        {
+          "file": "photos/IMG_20261216_155942.jpg",
+          "grad": 3.51,
+          "std": 79.07,
+          "mean": 146.2,
+          "bytes": 426475
+        },
+        {
+          "file": "photos/IMG_20261216_155942_1.jpg",
+          "grad": 5.01,
+          "std": 55.95,
+          "mean": 194.5,
+          "bytes": 427330
+        },
+        {
+          "file": "photos/IMG_20261216_155943.jpg",
+          "grad": 5.05,
+          "std": 38.6,
+          "mean": 142.6,
+          "bytes": 516290
+        },
+        {
+          "file": "photos/IMG_20261216_155943_1.jpg",
+          "grad": 3.86,
+          "std": 44.58,
+          "mean": 155.6,
+          "bytes": 480484
+        },
+        {
+          "file": "photos/IMG_20261216_155944.jpg",
+          "grad": 4.33,
+          "std": 46.3,
+          "mean": 152.8,
+          "bytes": 495776
+        },
+        {
+          "file": "photos/IMG_20261216_155944_1.jpg",
+          "grad": 4.97,
+          "std": 44.83,
+          "mean": 151.2,
+          "bytes": 531713
+        },
+        {
+          "file": "photos/IMG_20261216_155944_2.jpg",
+          "grad": 4.1,
+          "std": 37.08,
+          "mean": 152.1,
+          "bytes": 510709
+        },
+        {
+          "file": "photos/IMG_20261216_155945.jpg",
+          "grad": 4.26,
+          "std": 39.24,
+          "mean": 114.1,
+          "bytes": 539646
+        },
+        {
+          "file": "photos/IMG_20261216_155946_1.jpg",
+          "grad": 7.06,
+          "std": 48.27,
+          "mean": 75.4,
+          "bytes": 567067
+        },
+        {
+          "file": "photos/IMG_20261216_155947.jpg",
+          "grad": 3.81,
+          "std": 38.01,
+          "mean": 70.5,
+          "bytes": 540598
+        },
+        {
+          "file": "photos/IMG_20261216_155948.jpg",
+          "grad": 4.72,
+          "std": 54.18,
+          "mean": 127.7,
+          "bytes": 579078
+        },
+        {
+          "file": "photos/IMG_20261216_155948_1.jpg",
+          "grad": 6.87,
+          "std": 52.6,
+          "mean": 113.9,
+          "bytes": 635746
+        },
+        {
+          "file": "photos/IMG_20261216_155949.jpg",
+          "grad": 3.61,
+          "std": 57.52,
+          "mean": 135.4,
+          "bytes": 463113
+        },
+        {
+          "file": "photos/IMG_20261216_155950.jpg",
+          "grad": 3.99,
+          "std": 29.05,
+          "mean": 134.6,
+          "bytes": 561043
+        },
+        {
+          "file": "photos/IMG_20261216_155950_1.jpg",
+          "grad": 4.16,
+          "std": 30.95,
+          "mean": 124.8,
+          "bytes": 583746
+        },
+        {
+          "file": "photos/IMG_20261216_155952.jpg",
+          "grad": 3.64,
+          "std": 22.18,
+          "mean": 133.9,
+          "bytes": 537125
+        },
+        {
+          "file": "photos/IMG_20261216_155952_1.jpg",
+          "grad": 3.54,
+          "std": 19.8,
+          "mean": 138.7,
+          "bytes": 474941
+        },
+        {
+          "file": "photos/IMG_20261216_160002_1.jpg",
+          "grad": 3.48,
+          "std": 31.8,
+          "mean": 136.2,
+          "bytes": 517573
+        },
+        {
+          "file": "photos/IMG_20261216_160003.jpg",
+          "grad": 4.35,
+          "std": 43.05,
+          "mean": 120.3,
+          "bytes": 526787
+        },
+        {
+          "file": "photos/IMG_20261216_160003_1.jpg",
+          "grad": 7.45,
+          "std": 45.72,
+          "mean": 114.1,
+          "bytes": 581640
+        },
+        {
+          "file": "photos/IMG_20261216_160004.jpg",
+          "grad": 3.99,
+          "std": 37.2,
+          "mean": 128.2,
+          "bytes": 530298
+        },
+        {
+          "file": "photos/IMG_20261216_160005.jpg",
+          "grad": 3.43,
+          "std": 37.3,
+          "mean": 146.4,
+          "bytes": 480213
+        },
+        {
+          "file": "photos/IMG_20261216_160005_1.jpg",
+          "grad": 5.02,
+          "std": 50.62,
+          "mean": 120.4,
+          "bytes": 511492
+        },
+        {
+          "file": "photos/IMG_20261216_160006.jpg",
+          "grad": 5.3,
+          "std": 64.54,
+          "mean": 111.1,
+          "bytes": 476617
+        },
+        {
+          "file": "photos/IMG_20261216_160006_1.jpg",
+          "grad": 5.09,
+          "std": 43.87,
+          "mean": 156.1,
+          "bytes": 488718
+        },
+        {
+          "file": "photos/IMG_20261216_160008.jpg",
+          "grad": 9.21,
+          "std": 45.27,
+          "mean": 135.7,
+          "bytes": 540095
+        },
+        {
+          "file": "photos/IMG_20261216_160008_1.jpg",
+          "grad": 10.6,
+          "std": 50.23,
+          "mean": 129.0,
+          "bytes": 544335
+        },
+        {
+          "file": "photos/IMG_20261216_160009.jpg",
+          "grad": 10.26,
+          "std": 55.21,
+          "mean": 125.4,
+          "bytes": 515878
+        },
+        {
+          "file": "photos/IMG_20261216_160009_1.jpg",
+          "grad": 11.98,
+          "std": 60.19,
+          "mean": 121.6,
+          "bytes": 548500
+        },
+        {
+          "file": "photos/IMG_20261216_160010.jpg",
+          "grad": 12.41,
+          "std": 51.77,
+          "mean": 101.4,
+          "bytes": 555532
+        },
+        {
+          "file": "photos/IMG_20261216_160010_1.jpg",
+          "grad": 9.32,
+          "std": 47.06,
+          "mean": 107.3,
+          "bytes": 561975
+        },
+        {
+          "file": "photos/IMG_20261216_160012.jpg",
+          "grad": 4.8,
+          "std": 25.57,
+          "mean": 102.6,
+          "bytes": 584902
+        },
+        {
+          "file": "photos/IMG_20261216_160013.jpg",
+          "grad": 4.11,
+          "std": 51.4,
+          "mean": 167.0,
+          "bytes": 471635
+        },
+        {
+          "file": "photos/IMG_20261216_160014.jpg",
+          "grad": 8.26,
+          "std": 39.18,
+          "mean": 121.9,
+          "bytes": 584467
+        },
+        {
+          "file": "photos/IMG_20261216_160014_1.jpg",
+          "grad": 8.11,
+          "std": 39.45,
+          "mean": 143.3,
+          "bytes": 528475
+        },
+        {
+          "file": "photos/IMG_20261216_160015.jpg",
+          "grad": 5.04,
+          "std": 81.47,
+          "mean": 178.3,
+          "bytes": 316733
+        },
+        {
+          "file": "photos/IMG_20261216_160016.jpg",
+          "grad": 6.68,
+          "std": 27.22,
+          "mean": 74.1,
+          "bytes": 580539
+        },
+        {
+          "file": "photos/IMG_20261216_160016_1.jpg",
+          "grad": 6.62,
+          "std": 42.68,
+          "mean": 135.0,
+          "bytes": 542483
+        },
+        {
+          "file": "photos/IMG_20261216_160017.jpg",
+          "grad": 6.16,
+          "std": 39.03,
+          "mean": 108.5,
+          "bytes": 552833
+        },
+        {
+          "file": "photos/IMG_20261216_160018.jpg",
+          "grad": 3.44,
+          "std": 18.92,
+          "mean": 85.4,
+          "bytes": 559186
+        },
+        {
+          "file": "photos/IMG_20261216_160019.jpg",
+          "grad": 3.9,
+          "std": 52.98,
+          "mean": 164.1,
+          "bytes": 476306
+        },
+        {
+          "file": "photos/IMG_20261216_160022.jpg",
+          "grad": 4.61,
+          "std": 87.18,
+          "mean": 146.9,
+          "bytes": 332501
+        },
+        {
+          "file": "photos/IMG_20261216_160022_1.jpg",
+          "grad": 5.78,
+          "std": 64.98,
+          "mean": 103.6,
+          "bytes": 462269
+        },
+        {
+          "file": "photos/IMG_20261216_160023.jpg",
+          "grad": 6.76,
+          "std": 32.14,
+          "mean": 86.6,
+          "bytes": 586277
+        },
+        {
+          "file": "photos/IMG_20261216_160023_1.jpg",
+          "grad": 10.23,
+          "std": 34.19,
+          "mean": 136.5,
+          "bytes": 610088
+        },
+        {
+          "file": "photos/IMG_20261216_160026.jpg",
+          "grad": 9.52,
+          "std": 31.58,
+          "mean": 89.9,
+          "bytes": 602782
+        },
+        {
+          "file": "photos/IMG_20261216_160041.jpg",
+          "grad": 8.36,
+          "std": 36.65,
+          "mean": 147.1,
+          "bytes": 557181
+        },
+        {
+          "file": "photos/IMG_20261216_160042.jpg",
+          "grad": 11.52,
+          "std": 34.16,
+          "mean": 112.0,
+          "bytes": 660810
+        },
+        {
+          "file": "photos/IMG_20261216_160043.jpg",
+          "grad": 6.97,
+          "std": 30.58,
+          "mean": 129.3,
+          "bytes": 623121
+        },
+        {
+          "file": "photos/IMG_20261216_160044.jpg",
+          "grad": 7.77,
+          "std": 30.18,
+          "mean": 141.1,
+          "bytes": 597410
+        },
+        {
+          "file": "photos/IMG_20261216_160044_1.jpg",
+          "grad": 4.65,
+          "std": 24.43,
+          "mean": 158.7,
+          "bytes": 497948
+        },
+        {
+          "file": "photos/IMG_20261216_160045.jpg",
+          "grad": 3.31,
+          "std": 30.79,
+          "mean": 161.3,
+          "bytes": 449485
+        },
+        {
+          "file": "photos/IMG_20261216_160048.jpg",
+          "grad": 3.37,
+          "std": 58.42,
+          "mean": 135.6,
+          "bytes": 445109
+        },
+        {
+          "file": "photos/IMG_20261216_160048_1.jpg",
+          "grad": 3.69,
+          "std": 47.75,
+          "mean": 164.9,
+          "bytes": 445814
+        },
+        {
+          "file": "photos/IMG_20261216_160049.jpg",
+          "grad": 5.49,
+          "std": 57.56,
+          "mean": 153.4,
+          "bytes": 499393
+        },
+        {
+          "file": "photos/IMG_20261216_160050.jpg",
+          "grad": 6.08,
+          "std": 58.42,
+          "mean": 155.0,
+          "bytes": 524996
+        },
+        {
+          "file": "photos/IMG_20261216_160050_1.jpg",
+          "grad": 5.6,
+          "std": 51.17,
+          "mean": 158.1,
+          "bytes": 507437
+        },
+        {
+          "file": "photos/IMG_20261216_160051.jpg",
+          "grad": 7.73,
+          "std": 61.9,
+          "mean": 147.2,
+          "bytes": 578872
+        },
+        {
+          "file": "photos/IMG_20261216_160052.jpg",
+          "grad": 6.74,
+          "std": 61.02,
+          "mean": 142.7,
+          "bytes": 522830
+        },
+        {
+          "file": "photos/IMG_20261216_160053.jpg",
+          "grad": 8.47,
+          "std": 61.85,
+          "mean": 139.1,
+          "bytes": 586878
+        },
+        {
+          "file": "photos/IMG_20261216_160053_1.jpg",
+          "grad": 5.75,
+          "std": 56.88,
+          "mean": 138.6,
+          "bytes": 520004
+        },
+        {
+          "file": "photos/IMG_20261216_160054.jpg",
+          "grad": 11.77,
+          "std": 63.87,
+          "mean": 115.4,
+          "bytes": 578332
+        },
+        {
+          "file": "photos/IMG_20261216_160055.jpg",
+          "grad": 7.78,
+          "std": 54.26,
+          "mean": 105.2,
+          "bytes": 535767
+        },
+        {
+          "file": "photos/IMG_20261216_160055_1.jpg",
+          "grad": 8.23,
+          "std": 52.42,
+          "mean": 113.1,
+          "bytes": 579427
+        },
+        {
+          "file": "photos/IMG_20261216_160056.jpg",
+          "grad": 6.77,
+          "std": 53.93,
+          "mean": 135.3,
+          "bytes": 520908
+        },
+        {
+          "file": "photos/IMG_20261216_160057.jpg",
+          "grad": 9.07,
+          "std": 52.9,
+          "mean": 135.9,
+          "bytes": 565651
+        },
+        {
+          "file": "photos/IMG_20261216_160057_1.jpg",
+          "grad": 5.12,
+          "std": 51.16,
+          "mean": 139.9,
+          "bytes": 484270
+        },
+        {
+          "file": "photos/IMG_20261216_160059.jpg",
+          "grad": 9.09,
+          "std": 91.72,
+          "mean": 119.8,
+          "bytes": 486075
+        }
+      ],
+      "reference_photos": [
+        {
+          "file": "reference/IMG_20261216_160007.jpg",
+          "grad": 6.58,
+          "std": 45.93,
+          "mean": 136.7,
+          "bytes": 479726
+        },
+        {
+          "file": "reference/IMG_20261216_160011.jpg",
+          "grad": 7.71,
+          "std": 44.55,
+          "mean": 91.7,
+          "bytes": 579744
+        },
+        {
+          "file": "reference/IMG_20261216_160017_1.jpg",
+          "grad": 6.22,
+          "std": 37.24,
+          "mean": 115.4,
+          "bytes": 585971
+        },
+        {
+          "file": "reference/IMG_20261216_160042_1.jpg",
+          "grad": 10.75,
+          "std": 31.95,
+          "mean": 110.6,
+          "bytes": 626482
+        },
+        {
+          "file": "reference/IMG_20261216_160052_1.jpg",
+          "grad": 8.24,
+          "std": 62.27,
+          "mean": 139.1,
+          "bytes": 582267
+        },
+        {
+          "file": "reference/IMG_20261216_160055_2.jpg",
+          "grad": 7.99,
+          "std": 52.56,
+          "mean": 121.6,
+          "bytes": 554707
+        }
+      ],
+      "videos": [
+        {
+          "file": "videos/VID_20261216_160028.mp4",
+          "bytes": 155939998,
+          "mib": 148.72,
+          "duration_sec": 88.7,
+          "lfs": true
+        }
+      ]
+    },
+    "04-quintal-portao-e-area-obras": {
+      "title": "Quintal — Portão, Corredor Lateral e Zona de Obras",
+      "environment": "outdoor",
+      "description": "Pátio exterior amplo com portão metálico, grades, varões/ferros, blocos de betão, chapas metálicas e corredor lateral.",
+      "reconstruction_photos_count": 66,
+      "reference_photos_count": 6,
+      "videos_count": 3,
+      "reconstruction_photos": [
+        {
+          "file": "photos/IMG_20261216_160100.jpg",
+          "grad": 5.85,
+          "std": 81.98,
+          "mean": 137.9,
+          "bytes": 420051
+        },
+        {
+          "file": "photos/IMG_20261216_160143.jpg",
+          "grad": 14.64,
+          "std": 65.49,
+          "mean": 145.9,
+          "bytes": 646396
+        },
+        {
+          "file": "photos/IMG_20261216_160144.jpg",
+          "grad": 13.77,
+          "std": 56.69,
+          "mean": 112.1,
+          "bytes": 663042
+        },
+        {
+          "file": "photos/IMG_20261216_160145.jpg",
+          "grad": 18.01,
+          "std": 68.61,
+          "mean": 127.9,
+          "bytes": 724666
+        },
+        {
+          "file": "photos/IMG_20261216_160146.jpg",
+          "grad": 20.19,
+          "std": 54.78,
+          "mean": 152.5,
+          "bytes": 713093
+        },
+        {
+          "file": "photos/IMG_20261216_160147.jpg",
+          "grad": 17.08,
+          "std": 58.82,
+          "mean": 167.2,
+          "bytes": 659135
+        },
+        {
+          "file": "photos/IMG_20261216_160147_1.jpg",
+          "grad": 10.05,
+          "std": 52.12,
+          "mean": 143.4,
+          "bytes": 679712
+        },
+        {
+          "file": "photos/IMG_20261216_160148.jpg",
+          "grad": 8.72,
+          "std": 54.51,
+          "mean": 144.6,
+          "bytes": 653968
+        },
+        {
+          "file": "photos/IMG_20261216_160148_1.jpg",
+          "grad": 9.44,
+          "std": 55.7,
+          "mean": 128.4,
+          "bytes": 674995
+        },
+        {
+          "file": "photos/IMG_20261216_160149.jpg",
+          "grad": 10.34,
+          "std": 58.34,
+          "mean": 130.0,
+          "bytes": 671595
+        },
+        {
+          "file": "photos/IMG_20261216_160149_1.jpg",
+          "grad": 14.14,
+          "std": 50.71,
+          "mean": 125.8,
+          "bytes": 762245
+        },
+        {
+          "file": "photos/IMG_20261216_160150_1.jpg",
+          "grad": 12.97,
+          "std": 54.06,
+          "mean": 153.6,
+          "bytes": 633342
+        },
+        {
+          "file": "photos/IMG_20261216_160151.jpg",
+          "grad": 19.51,
+          "std": 60.36,
+          "mean": 116.6,
+          "bytes": 805135
+        },
+        {
+          "file": "photos/IMG_20261216_160152.jpg",
+          "grad": 12.23,
+          "std": 55.69,
+          "mean": 118.1,
+          "bytes": 633495
+        },
+        {
+          "file": "photos/IMG_20261216_160154.jpg",
+          "grad": 15.69,
+          "std": 54.1,
+          "mean": 133.3,
+          "bytes": 693465
+        },
+        {
+          "file": "photos/IMG_20261216_160156.jpg",
+          "grad": 13.57,
+          "std": 52.75,
+          "mean": 152.2,
+          "bytes": 608826
+        },
+        {
+          "file": "photos/IMG_20261216_160157_1.jpg",
+          "grad": 17.39,
+          "std": 58.65,
+          "mean": 133.5,
+          "bytes": 573970
+        },
+        {
+          "file": "photos/IMG_20261216_160158.jpg",
+          "grad": 15.77,
+          "std": 69.68,
+          "mean": 144.8,
+          "bytes": 543456
+        },
+        {
+          "file": "photos/IMG_20261216_160159.jpg",
+          "grad": 7.61,
+          "std": 47.66,
+          "mean": 188.3,
+          "bytes": 516340
+        },
+        {
+          "file": "photos/IMG_20261216_160159_1.jpg",
+          "grad": 10.6,
+          "std": 45.64,
+          "mean": 143.9,
+          "bytes": 549355
+        },
+        {
+          "file": "photos/IMG_20261216_160200.jpg",
+          "grad": 6.3,
+          "std": 43.27,
+          "mean": 126.1,
+          "bytes": 521798
+        },
+        {
+          "file": "photos/IMG_20261216_160201.jpg",
+          "grad": 3.94,
+          "std": 26.85,
+          "mean": 138.9,
+          "bytes": 467874
+        },
+        {
+          "file": "photos/IMG_20261216_160202.jpg",
+          "grad": 7.76,
+          "std": 27.59,
+          "mean": 135.5,
+          "bytes": 558381
+        },
+        {
+          "file": "photos/IMG_20261216_160203.jpg",
+          "grad": 9.1,
+          "std": 56.05,
+          "mean": 115.2,
+          "bytes": 617619
+        },
+        {
+          "file": "photos/IMG_20261216_160205.jpg",
+          "grad": 10.45,
+          "std": 34.89,
+          "mean": 140.7,
+          "bytes": 703107
+        },
+        {
+          "file": "photos/IMG_20261216_160206.jpg",
+          "grad": 9.45,
+          "std": 50.0,
+          "mean": 138.2,
+          "bytes": 623317
+        },
+        {
+          "file": "photos/IMG_20261216_160206_1.jpg",
+          "grad": 12.48,
+          "std": 46.97,
+          "mean": 134.0,
+          "bytes": 641576
+        },
+        {
+          "file": "photos/IMG_20261216_160208.jpg",
+          "grad": 9.44,
+          "std": 50.35,
+          "mean": 157.3,
+          "bytes": 562100
+        },
+        {
+          "file": "photos/IMG_20261216_160209_1.jpg",
+          "grad": 12.18,
+          "std": 54.82,
+          "mean": 119.0,
+          "bytes": 698251
+        },
+        {
+          "file": "photos/IMG_20261216_160210.jpg",
+          "grad": 11.04,
+          "std": 48.8,
+          "mean": 130.4,
+          "bytes": 696771
+        },
+        {
+          "file": "photos/IMG_20261216_160211.jpg",
+          "grad": 9.09,
+          "std": 42.9,
+          "mean": 131.4,
+          "bytes": 560911
+        },
+        {
+          "file": "photos/IMG_20261216_160212.jpg",
+          "grad": 11.17,
+          "std": 45.39,
+          "mean": 128.5,
+          "bytes": 630602
+        },
+        {
+          "file": "photos/IMG_20261216_160212_1.jpg",
+          "grad": 12.8,
+          "std": 56.8,
+          "mean": 142.4,
+          "bytes": 620996
+        },
+        {
+          "file": "photos/IMG_20261216_160222.jpg",
+          "grad": 10.35,
+          "std": 37.13,
+          "mean": 122.3,
+          "bytes": 606906
+        },
+        {
+          "file": "photos/IMG_20261216_160223_1.jpg",
+          "grad": 11.33,
+          "std": 47.2,
+          "mean": 144.6,
+          "bytes": 561265
+        },
+        {
+          "file": "photos/IMG_20261216_160224.jpg",
+          "grad": 13.28,
+          "std": 53.64,
+          "mean": 121.6,
+          "bytes": 650270
+        },
+        {
+          "file": "photos/IMG_20261216_160225.jpg",
+          "grad": 13.39,
+          "std": 59.18,
+          "mean": 120.9,
+          "bytes": 653589
+        },
+        {
+          "file": "photos/IMG_20261216_160225_1.jpg",
+          "grad": 9.57,
+          "std": 76.17,
+          "mean": 148.8,
+          "bytes": 490026
+        },
+        {
+          "file": "photos/IMG_20261216_160226.jpg",
+          "grad": 10.87,
+          "std": 70.52,
+          "mean": 134.0,
+          "bytes": 555087
+        },
+        {
+          "file": "photos/IMG_20261216_160233.jpg",
+          "grad": 9.05,
+          "std": 73.54,
+          "mean": 131.8,
+          "bytes": 513226
+        },
+        {
+          "file": "photos/IMG_20261216_160234.jpg",
+          "grad": 8.94,
+          "std": 70.41,
+          "mean": 130.0,
+          "bytes": 511957
+        },
+        {
+          "file": "photos/IMG_20261216_160234_1.jpg",
+          "grad": 8.35,
+          "std": 78.25,
+          "mean": 143.6,
+          "bytes": 476776
+        },
+        {
+          "file": "photos/IMG_20261216_160235.jpg",
+          "grad": 7.82,
+          "std": 88.97,
+          "mean": 115.3,
+          "bytes": 473018
+        },
+        {
+          "file": "photos/IMG_20261216_160236.jpg",
+          "grad": 8.79,
+          "std": 87.64,
+          "mean": 100.3,
+          "bytes": 565607
+        },
+        {
+          "file": "photos/IMG_20261216_160237.jpg",
+          "grad": 8.95,
+          "std": 91.6,
+          "mean": 151.0,
+          "bytes": 516080
+        },
+        {
+          "file": "photos/IMG_20261216_160237_1.jpg",
+          "grad": 9.54,
+          "std": 40.9,
+          "mean": 101.0,
+          "bytes": 614680
+        },
+        {
+          "file": "photos/IMG_20261216_160238.jpg",
+          "grad": 11.69,
+          "std": 41.16,
+          "mean": 162.3,
+          "bytes": 628571
+        },
+        {
+          "file": "photos/IMG_20261216_160239.jpg",
+          "grad": 7.18,
+          "std": 80.76,
+          "mean": 127.0,
+          "bytes": 487242
+        },
+        {
+          "file": "photos/IMG_20261216_160240.jpg",
+          "grad": 8.45,
+          "std": 56.38,
+          "mean": 115.5,
+          "bytes": 539587
+        },
+        {
+          "file": "photos/IMG_20261216_160240_1.jpg",
+          "grad": 9.59,
+          "std": 71.12,
+          "mean": 93.3,
+          "bytes": 623556
+        },
+        {
+          "file": "photos/IMG_20261216_160241.jpg",
+          "grad": 7.72,
+          "std": 45.25,
+          "mean": 104.8,
+          "bytes": 548602
+        },
+        {
+          "file": "photos/IMG_20261216_160242.jpg",
+          "grad": 9.0,
+          "std": 48.64,
+          "mean": 115.7,
+          "bytes": 567398
+        },
+        {
+          "file": "photos/IMG_20261216_160243.jpg",
+          "grad": 9.11,
+          "std": 71.27,
+          "mean": 140.9,
+          "bytes": 630741
+        },
+        {
+          "file": "photos/IMG_20261216_160244.jpg",
+          "grad": 4.52,
+          "std": 30.71,
+          "mean": 139.0,
+          "bytes": 478354
+        },
+        {
+          "file": "photos/IMG_20261216_160246.jpg",
+          "grad": 5.58,
+          "std": 26.0,
+          "mean": 147.0,
+          "bytes": 572692
+        },
+        {
+          "file": "photos/IMG_20261216_160247.jpg",
+          "grad": 5.72,
+          "std": 46.26,
+          "mean": 87.7,
+          "bytes": 546822
+        },
+        {
+          "file": "photos/IMG_20261216_160247_1.jpg",
+          "grad": 4.75,
+          "std": 66.31,
+          "mean": 146.0,
+          "bytes": 487688
+        },
+        {
+          "file": "photos/IMG_20261216_160259.jpg",
+          "grad": 4.76,
+          "std": 26.25,
+          "mean": 139.3,
+          "bytes": 467872
+        },
+        {
+          "file": "photos/IMG_20261216_160355.jpg",
+          "grad": 10.57,
+          "std": 40.67,
+          "mean": 70.7,
+          "bytes": 660410
+        },
+        {
+          "file": "photos/IMG_20261216_160356.jpg",
+          "grad": 9.96,
+          "std": 55.15,
+          "mean": 87.8,
+          "bytes": 604552
+        },
+        {
+          "file": "photos/IMG_20261216_160356_1.jpg",
+          "grad": 8.82,
+          "std": 53.39,
+          "mean": 84.7,
+          "bytes": 575305
+        },
+        {
+          "file": "photos/IMG_20261216_160357.jpg",
+          "grad": 7.98,
+          "std": 50.71,
+          "mean": 82.9,
+          "bytes": 569789
+        },
+        {
+          "file": "photos/IMG_20261216_160357_1.jpg",
+          "grad": 6.14,
+          "std": 47.66,
+          "mean": 81.7,
+          "bytes": 541575
+        },
+        {
+          "file": "photos/IMG_20261216_160358.jpg",
+          "grad": 7.45,
+          "std": 51.01,
+          "mean": 84.3,
+          "bytes": 559308
+        },
+        {
+          "file": "photos/IMG_20261216_160358_1.jpg",
+          "grad": 11.12,
+          "std": 59.05,
+          "mean": 89.0,
+          "bytes": 595893
+        },
+        {
+          "file": "photos/IMG_20261216_160359.jpg",
+          "grad": 12.01,
+          "std": 63.53,
+          "mean": 99.7,
+          "bytes": 606438
+        }
+      ],
+      "reference_photos": [
+        {
+          "file": "reference/IMG_20261216_160145_1.jpg",
+          "grad": 15.71,
+          "std": 49.06,
+          "mean": 180.7,
+          "bytes": 720225
+        },
+        {
+          "file": "reference/IMG_20261216_160150.jpg",
+          "grad": 12.34,
+          "std": 40.79,
+          "mean": 137.0,
+          "bytes": 667369
+        },
+        {
+          "file": "reference/IMG_20261216_160157.jpg",
+          "grad": 19.46,
+          "std": 59.57,
+          "mean": 128.9,
+          "bytes": 616371
+        },
+        {
+          "file": "reference/IMG_20261216_160209.jpg",
+          "grad": 11.67,
+          "std": 56.27,
+          "mean": 121.6,
+          "bytes": 703875
+        },
+        {
+          "file": "reference/IMG_20261216_160223.jpg",
+          "grad": 10.05,
+          "std": 39.12,
+          "mean": 120.9,
+          "bytes": 590965
+        },
+        {
+          "file": "reference/IMG_20261216_160243_1.jpg",
+          "grad": 10.35,
+          "std": 45.92,
+          "mean": 164.2,
+          "bytes": 632573
+        }
+      ],
+      "videos": [
+        {
+          "file": "videos/VID_20261216_160127.mp4",
+          "bytes": 116897574,
+          "mib": 111.48,
+          "duration_sec": 58.0,
+          "lfs": true
+        },
+        {
+          "file": "videos/VID_20261216_160304.mp4",
+          "bytes": 178834946,
+          "mib": 170.55,
+          "duration_sec": 89.3,
+          "lfs": true
+        },
+        {
+          "file": "videos/VID_20261216_160317.mp4",
+          "bytes": 21397285,
+          "mib": 20.41,
+          "duration_sec": 10.5,
+          "lfs": true
+        }
+      ]
+    },
+    "05-salao-principal-e-escada": {
+      "title": "Interior — Salão Principal em Betão e Escada",
+      "environment": "indoor",
+      "description": "Salão amplo com paredes em betão/reboco, pilar central, mesa plástica, cadeiras, TV sobre móvel de madeira e acesso/escada.",
+      "reconstruction_photos_count": 62,
+      "reference_photos_count": 6,
+      "videos_count": 3,
+      "reconstruction_photos": [
+        {
+          "file": "photos/IMG_20261216_160400.jpg",
+          "grad": 9.37,
+          "std": 64.74,
+          "mean": 101.5,
+          "bytes": 567988
+        },
+        {
+          "file": "photos/IMG_20261216_160400_1.jpg",
+          "grad": 10.58,
+          "std": 61.1,
+          "mean": 89.6,
+          "bytes": 593564
+        },
+        {
+          "file": "photos/IMG_20261216_160402.jpg",
+          "grad": 6.72,
+          "std": 37.67,
+          "mean": 112.5,
+          "bytes": 604436
+        },
+        {
+          "file": "photos/IMG_20261216_160402_1.jpg",
+          "grad": 8.18,
+          "std": 35.57,
+          "mean": 112.0,
+          "bytes": 633046
+        },
+        {
+          "file": "photos/IMG_20261216_160403.jpg",
+          "grad": 4.78,
+          "std": 30.0,
+          "mean": 115.3,
+          "bytes": 596380
+        },
+        {
+          "file": "photos/IMG_20261216_160404.jpg",
+          "grad": 5.3,
+          "std": 47.81,
+          "mean": 125.7,
+          "bytes": 562102
+        },
+        {
+          "file": "photos/IMG_20261216_160404_1.jpg",
+          "grad": 4.29,
+          "std": 58.57,
+          "mean": 114.6,
+          "bytes": 483205
+        },
+        {
+          "file": "photos/IMG_20261216_160405.jpg",
+          "grad": 3.32,
+          "std": 46.5,
+          "mean": 72.2,
+          "bytes": 505723
+        },
+        {
+          "file": "photos/IMG_20261216_160405_1.jpg",
+          "grad": 4.54,
+          "std": 30.33,
+          "mean": 71.8,
+          "bytes": 586711
+        },
+        {
+          "file": "photos/IMG_20261216_160406.jpg",
+          "grad": 4.25,
+          "std": 31.29,
+          "mean": 140.0,
+          "bytes": 570443
+        },
+        {
+          "file": "photos/IMG_20261216_160407.jpg",
+          "grad": 3.41,
+          "std": 38.31,
+          "mean": 83.8,
+          "bytes": 578963
+        },
+        {
+          "file": "photos/IMG_20261216_160408.jpg",
+          "grad": 3.86,
+          "std": 27.5,
+          "mean": 88.5,
+          "bytes": 636940
+        },
+        {
+          "file": "photos/IMG_20261216_160408_1.jpg",
+          "grad": 3.47,
+          "std": 27.98,
+          "mean": 107.5,
+          "bytes": 618767
+        },
+        {
+          "file": "photos/IMG_20261216_160409.jpg",
+          "grad": 5.41,
+          "std": 36.95,
+          "mean": 101.7,
+          "bytes": 647311
+        },
+        {
+          "file": "photos/IMG_20261216_160409_1.jpg",
+          "grad": 7.82,
+          "std": 43.54,
+          "mean": 108.7,
+          "bytes": 666666
+        },
+        {
+          "file": "photos/IMG_20261216_160411.jpg",
+          "grad": 3.94,
+          "std": 58.28,
+          "mean": 142.0,
+          "bytes": 514372
+        },
+        {
+          "file": "photos/IMG_20261216_160411_1.jpg",
+          "grad": 4.2,
+          "std": 81.17,
+          "mean": 125.0,
+          "bytes": 425027
+        },
+        {
+          "file": "photos/IMG_20261216_160412.jpg",
+          "grad": 4.26,
+          "std": 30.71,
+          "mean": 68.5,
+          "bytes": 563191
+        },
+        {
+          "file": "photos/IMG_20261216_160413.jpg",
+          "grad": 6.87,
+          "std": 42.94,
+          "mean": 81.9,
+          "bytes": 623929
+        },
+        {
+          "file": "photos/IMG_20261216_160413_1.jpg",
+          "grad": 4.24,
+          "std": 36.01,
+          "mean": 147.0,
+          "bytes": 529929
+        },
+        {
+          "file": "photos/IMG_20261216_160414.jpg",
+          "grad": 4.35,
+          "std": 41.8,
+          "mean": 136.4,
+          "bytes": 522941
+        },
+        {
+          "file": "photos/IMG_20261216_160414_1.jpg",
+          "grad": 4.21,
+          "std": 43.45,
+          "mean": 119.1,
+          "bytes": 595559
+        },
+        {
+          "file": "photos/IMG_20261216_160415.jpg",
+          "grad": 4.91,
+          "std": 53.52,
+          "mean": 89.8,
+          "bytes": 623069
+        },
+        {
+          "file": "photos/IMG_20261216_160415_1.jpg",
+          "grad": 3.45,
+          "std": 37.74,
+          "mean": 67.5,
+          "bytes": 616156
+        },
+        {
+          "file": "photos/IMG_20261216_160416.jpg",
+          "grad": 6.61,
+          "std": 57.11,
+          "mean": 72.4,
+          "bytes": 559732
+        },
+        {
+          "file": "photos/IMG_20261216_160418.jpg",
+          "grad": 5.92,
+          "std": 51.64,
+          "mean": 116.0,
+          "bytes": 632789
+        },
+        {
+          "file": "photos/IMG_20261216_160418_1.jpg",
+          "grad": 7.55,
+          "std": 53.3,
+          "mean": 76.1,
+          "bytes": 518016
+        },
+        {
+          "file": "photos/IMG_20261216_160423_1.jpg",
+          "grad": 8.66,
+          "std": 54.39,
+          "mean": 111.2,
+          "bytes": 625166
+        },
+        {
+          "file": "photos/IMG_20261216_160424_1.jpg",
+          "grad": 4.18,
+          "std": 35.55,
+          "mean": 116.7,
+          "bytes": 574065
+        },
+        {
+          "file": "photos/IMG_20261216_160425.jpg",
+          "grad": 3.44,
+          "std": 36.55,
+          "mean": 82.6,
+          "bytes": 546873
+        },
+        {
+          "file": "photos/IMG_20261216_160428.jpg",
+          "grad": 10.96,
+          "std": 57.13,
+          "mean": 87.1,
+          "bytes": 608998
+        },
+        {
+          "file": "photos/IMG_20261216_160428_1.jpg",
+          "grad": 10.43,
+          "std": 59.92,
+          "mean": 92.4,
+          "bytes": 592750
+        },
+        {
+          "file": "photos/IMG_20261216_160429.jpg",
+          "grad": 10.35,
+          "std": 64.64,
+          "mean": 121.7,
+          "bytes": 563501
+        },
+        {
+          "file": "photos/IMG_20261216_160430.jpg",
+          "grad": 16.2,
+          "std": 80.7,
+          "mean": 113.5,
+          "bytes": 571984
+        },
+        {
+          "file": "photos/IMG_20261216_160431_1.jpg",
+          "grad": 20.94,
+          "std": 79.92,
+          "mean": 96.6,
+          "bytes": 654555
+        },
+        {
+          "file": "photos/IMG_20261216_160432.jpg",
+          "grad": 20.12,
+          "std": 80.06,
+          "mean": 95.9,
+          "bytes": 670371
+        },
+        {
+          "file": "photos/IMG_20261216_160433.jpg",
+          "grad": 18.17,
+          "std": 79.56,
+          "mean": 93.9,
+          "bytes": 628012
+        },
+        {
+          "file": "photos/IMG_20261216_160433_1.jpg",
+          "grad": 12.2,
+          "std": 80.05,
+          "mean": 127.3,
+          "bytes": 564595
+        },
+        {
+          "file": "photos/IMG_20261216_160434.jpg",
+          "grad": 11.55,
+          "std": 78.08,
+          "mean": 126.1,
+          "bytes": 597425
+        },
+        {
+          "file": "photos/IMG_20261216_160437.jpg",
+          "grad": 3.64,
+          "std": 40.09,
+          "mean": 130.7,
+          "bytes": 544543
+        },
+        {
+          "file": "photos/IMG_20261216_160437_1.jpg",
+          "grad": 4.3,
+          "std": 38.3,
+          "mean": 123.1,
+          "bytes": 577409
+        },
+        {
+          "file": "photos/IMG_20261216_160438.jpg",
+          "grad": 5.43,
+          "std": 33.85,
+          "mean": 141.8,
+          "bytes": 477864
+        },
+        {
+          "file": "photos/IMG_20261216_160439.jpg",
+          "grad": 5.15,
+          "std": 34.93,
+          "mean": 121.6,
+          "bytes": 626031
+        },
+        {
+          "file": "photos/IMG_20261216_160439_1.jpg",
+          "grad": 3.94,
+          "std": 36.88,
+          "mean": 105.1,
+          "bytes": 590620
+        },
+        {
+          "file": "photos/IMG_20261216_160440_1.jpg",
+          "grad": 4.5,
+          "std": 33.94,
+          "mean": 122.1,
+          "bytes": 590361
+        },
+        {
+          "file": "photos/IMG_20261216_160441.jpg",
+          "grad": 3.3,
+          "std": 36.85,
+          "mean": 124.3,
+          "bytes": 571683
+        },
+        {
+          "file": "photos/IMG_20261216_160443_1.jpg",
+          "grad": 4.15,
+          "std": 29.46,
+          "mean": 123.5,
+          "bytes": 521017
+        },
+        {
+          "file": "photos/IMG_20261216_160444.jpg",
+          "grad": 5.26,
+          "std": 40.56,
+          "mean": 133.5,
+          "bytes": 491352
+        },
+        {
+          "file": "photos/IMG_20261216_160444_1.jpg",
+          "grad": 8.2,
+          "std": 49.47,
+          "mean": 130.3,
+          "bytes": 506429
+        },
+        {
+          "file": "photos/IMG_20261216_160445.jpg",
+          "grad": 7.67,
+          "std": 48.53,
+          "mean": 139.0,
+          "bytes": 491764
+        },
+        {
+          "file": "photos/IMG_20261216_160455_1.jpg",
+          "grad": 4.02,
+          "std": 49.19,
+          "mean": 137.1,
+          "bytes": 507698
+        },
+        {
+          "file": "photos/IMG_20261216_160457.jpg",
+          "grad": 4.43,
+          "std": 45.45,
+          "mean": 120.3,
+          "bytes": 570452
+        },
+        {
+          "file": "photos/IMG_20261216_160457_1.jpg",
+          "grad": 4.46,
+          "std": 44.1,
+          "mean": 132.1,
+          "bytes": 561705
+        },
+        {
+          "file": "photos/IMG_20261216_160458.jpg",
+          "grad": 6.6,
+          "std": 41.21,
+          "mean": 125.5,
+          "bytes": 611383
+        },
+        {
+          "file": "photos/IMG_20261216_160515.jpg",
+          "grad": 6.2,
+          "std": 59.95,
+          "mean": 95.2,
+          "bytes": 548101
+        },
+        {
+          "file": "photos/IMG_20261216_160516.jpg",
+          "grad": 3.45,
+          "std": 34.39,
+          "mean": 106.5,
+          "bytes": 576031
+        },
+        {
+          "file": "photos/IMG_20261216_160520.jpg",
+          "grad": 6.79,
+          "std": 49.22,
+          "mean": 152.1,
+          "bytes": 520292
+        },
+        {
+          "file": "photos/IMG_20261216_160521.jpg",
+          "grad": 3.95,
+          "std": 46.95,
+          "mean": 118.6,
+          "bytes": 515151
+        },
+        {
+          "file": "photos/IMG_20261216_160523.jpg",
+          "grad": 3.86,
+          "std": 40.4,
+          "mean": 132.3,
+          "bytes": 527896
+        },
+        {
+          "file": "photos/IMG_20261216_160526.jpg",
+          "grad": 3.38,
+          "std": 32.6,
+          "mean": 134.4,
+          "bytes": 523241
+        },
+        {
+          "file": "photos/IMG_20261216_160528.jpg",
+          "grad": 5.21,
+          "std": 55.23,
+          "mean": 105.1,
+          "bytes": 593917
+        },
+        {
+          "file": "photos/IMG_20261216_160528_1.jpg",
+          "grad": 4.97,
+          "std": 50.51,
+          "mean": 90.5,
+          "bytes": 600138
+        }
+      ],
+      "reference_photos": [
+        {
+          "file": "reference/IMG_20261216_160401.jpg",
+          "grad": 6.97,
+          "std": 38.9,
+          "mean": 73.4,
+          "bytes": 604937
+        },
+        {
+          "file": "reference/IMG_20261216_160410.jpg",
+          "grad": 6.24,
+          "std": 45.1,
+          "mean": 123.2,
+          "bytes": 594951
+        },
+        {
+          "file": "reference/IMG_20261216_160424.jpg",
+          "grad": 5.99,
+          "std": 42.74,
+          "mean": 122.8,
+          "bytes": 612204
+        },
+        {
+          "file": "reference/IMG_20261216_160431.jpg",
+          "grad": 18.67,
+          "std": 86.58,
+          "mean": 118.1,
+          "bytes": 638045
+        },
+        {
+          "file": "reference/IMG_20261216_160435.jpg",
+          "grad": 10.77,
+          "std": 72.0,
+          "mean": 130.6,
+          "bytes": 551833
+        },
+        {
+          "file": "reference/IMG_20261216_160458_1.jpg",
+          "grad": 8.0,
+          "std": 40.3,
+          "mean": 127.4,
+          "bytes": 640954
+        }
+      ],
+      "videos": [
+        {
+          "file": "videos/VID_20261216_160419.mp4",
+          "bytes": 97862305,
+          "mib": 93.33,
+          "duration_sec": 60.2,
+          "lfs": true
+        },
+        {
+          "file": "videos/VID_20261216_160508.mp4",
+          "bytes": 70973025,
+          "mib": 67.69,
+          "duration_sec": 46.8,
+          "lfs": true
+        },
+        {
+          "file": "videos/VID_20261216_160601.mp4",
+          "bytes": 67732442,
+          "mib": 64.59,
+          "duration_sec": 48.1,
+          "lfs": true
+        }
+      ]
+    },
+    "06-quintal-fachada-grades-e-bananeira": {
+      "title": "Quintal — Fachada Exterior, Grades e Bananeira",
+      "environment": "outdoor",
+      "description": "Vista exterior da fachada com grades geométricas nas janelas, portão, escadote, grade metálica no chão, blocos e bananeira.",
+      "reconstruction_photos_count": 28,
+      "reference_photos_count": 3,
+      "videos_count": 1,
+      "reconstruction_photos": [
+        {
+          "file": "photos/IMG_20261216_160707.jpg",
+          "grad": 19.12,
+          "std": 71.69,
+          "mean": 129.5,
+          "bytes": 800217
+        },
+        {
+          "file": "photos/IMG_20261216_160708.jpg",
+          "grad": 13.47,
+          "std": 73.08,
+          "mean": 134.2,
+          "bytes": 642299
+        },
+        {
+          "file": "photos/IMG_20261216_160710.jpg",
+          "grad": 31.22,
+          "std": 71.42,
+          "mean": 133.3,
+          "bytes": 982952
+        },
+        {
+          "file": "photos/IMG_20261216_160713.jpg",
+          "grad": 22.68,
+          "std": 68.2,
+          "mean": 105.3,
+          "bytes": 725078
+        },
+        {
+          "file": "photos/IMG_20261216_160723.jpg",
+          "grad": 20.64,
+          "std": 65.23,
+          "mean": 111.3,
+          "bytes": 744914
+        },
+        {
+          "file": "photos/IMG_20261216_160724.jpg",
+          "grad": 26.66,
+          "std": 64.98,
+          "mean": 111.6,
+          "bytes": 820900
+        },
+        {
+          "file": "photos/IMG_20261216_160725.jpg",
+          "grad": 20.06,
+          "std": 57.31,
+          "mean": 125.5,
+          "bytes": 746427
+        },
+        {
+          "file": "photos/IMG_20261216_160726.jpg",
+          "grad": 17.33,
+          "std": 58.87,
+          "mean": 112.9,
+          "bytes": 686563
+        },
+        {
+          "file": "photos/IMG_20261216_160729.jpg",
+          "grad": 15.63,
+          "std": 67.42,
+          "mean": 54.4,
+          "bytes": 598056
+        },
+        {
+          "file": "photos/IMG_20261216_160731.jpg",
+          "grad": 17.51,
+          "std": 64.12,
+          "mean": 108.2,
+          "bytes": 668072
+        },
+        {
+          "file": "photos/IMG_20261216_160732.jpg",
+          "grad": 15.38,
+          "std": 56.52,
+          "mean": 106.3,
+          "bytes": 639972
+        },
+        {
+          "file": "photos/IMG_20261216_160736.jpg",
+          "grad": 20.01,
+          "std": 52.69,
+          "mean": 96.8,
+          "bytes": 697874
+        },
+        {
+          "file": "photos/IMG_20261216_160737.jpg",
+          "grad": 17.01,
+          "std": 37.82,
+          "mean": 75.0,
+          "bytes": 728131
+        },
+        {
+          "file": "photos/IMG_20261216_160738.jpg",
+          "grad": 13.48,
+          "std": 38.55,
+          "mean": 115.0,
+          "bytes": 641083
+        },
+        {
+          "file": "photos/IMG_20261216_160739.jpg",
+          "grad": 16.62,
+          "std": 40.41,
+          "mean": 88.6,
+          "bytes": 725931
+        },
+        {
+          "file": "photos/IMG_20261216_160740.jpg",
+          "grad": 15.29,
+          "std": 40.3,
+          "mean": 82.9,
+          "bytes": 744246
+        },
+        {
+          "file": "photos/IMG_20261216_160741.jpg",
+          "grad": 16.97,
+          "std": 54.67,
+          "mean": 77.9,
+          "bytes": 742455
+        },
+        {
+          "file": "photos/IMG_20261216_160742.jpg",
+          "grad": 24.27,
+          "std": 74.06,
+          "mean": 121.7,
+          "bytes": 742589
+        },
+        {
+          "file": "photos/IMG_20261216_160743.jpg",
+          "grad": 32.99,
+          "std": 68.04,
+          "mean": 99.6,
+          "bytes": 910611
+        },
+        {
+          "file": "photos/IMG_20261216_160744.jpg",
+          "grad": 13.9,
+          "std": 69.46,
+          "mean": 127.7,
+          "bytes": 653554
+        },
+        {
+          "file": "photos/IMG_20261216_160745.jpg",
+          "grad": 18.8,
+          "std": 78.83,
+          "mean": 116.4,
+          "bytes": 721333
+        },
+        {
+          "file": "photos/IMG_20261216_160746.jpg",
+          "grad": 21.07,
+          "std": 70.45,
+          "mean": 121.5,
+          "bytes": 716671
+        },
+        {
+          "file": "photos/IMG_20261216_160748.jpg",
+          "grad": 18.43,
+          "std": 70.92,
+          "mean": 137.3,
+          "bytes": 693463
+        },
+        {
+          "file": "photos/IMG_20261216_160748_1.jpg",
+          "grad": 18.49,
+          "std": 65.72,
+          "mean": 143.5,
+          "bytes": 691204
+        },
+        {
+          "file": "photos/IMG_20261216_160750.jpg",
+          "grad": 20.44,
+          "std": 59.07,
+          "mean": 144.0,
+          "bytes": 690110
+        },
+        {
+          "file": "photos/IMG_20261216_160751.jpg",
+          "grad": 15.39,
+          "std": 53.81,
+          "mean": 132.4,
+          "bytes": 693768
+        },
+        {
+          "file": "photos/IMG_20261216_160752.jpg",
+          "grad": 17.35,
+          "std": 48.39,
+          "mean": 127.8,
+          "bytes": 691734
+        },
+        {
+          "file": "photos/IMG_20261216_160754.jpg",
+          "grad": 16.81,
+          "std": 42.31,
+          "mean": 119.9,
+          "bytes": 616879
+        }
+      ],
+      "reference_photos": [
+        {
+          "file": "reference/IMG_20261216_160711.jpg",
+          "grad": 29.1,
+          "std": 58.26,
+          "mean": 117.5,
+          "bytes": 950572
+        },
+        {
+          "file": "reference/IMG_20261216_160741_1.jpg",
+          "grad": 19.54,
+          "std": 73.72,
+          "mean": 109.5,
+          "bytes": 725014
+        },
+        {
+          "file": "reference/IMG_20261216_160747.jpg",
+          "grad": 20.44,
+          "std": 75.99,
+          "mean": 135.6,
+          "bytes": 716657
+        }
+      ],
+      "videos": [
+        {
+          "file": "videos/VID_20261216_160756.mp4",
+          "bytes": 105462060,
+          "mib": 100.58,
+          "duration_sec": 52.3,
+          "lfs": true
+        }
+      ]
+    }
+  }
+}

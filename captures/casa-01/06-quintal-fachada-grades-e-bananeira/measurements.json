@@ -1,0 +1,26 @@
+{
+  "zone_id": "06-quintal-fachada-grades-e-bananeira",
+  "title": "Quintal — Fachada Exterior, Grades e Bananeira",
+  "unit": "meters",
+  "status": "pending_physical_measurement",
+  "measurements": [
+    {
+      "id": "facade_door_width_m",
+      "label": "Largura da porta na fachada",
+      "unit": "m",
+      "value": null
+    },
+    {
+      "id": "window_grille_h_m",
+      "label": "Altura da grade da janela na fachada",
+      "unit": "m",
+      "value": null
+    },
+    {
+      "id": "block_length_m",
+      "label": "Comprimento de um bloco de cimento",
+      "unit": "m",
+      "value": null
+    }
+  ]
+}

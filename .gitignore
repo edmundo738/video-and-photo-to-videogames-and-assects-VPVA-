@@ -1,0 +1,31 @@
+# Local unrelated save file (do not track or remove)
+Edmundo
+
+# Node / TypeScript / Vite
+node_modules/
+dist/
+dist-ssr/
+.vite/
+*.local
+*.tsbuildinfo
+
+# Python / Reconstruction workers
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Heavy temporary artifacts & caches
+tmp/
+*.tmp
+.cache/
+
+# Playwright & test scratch
+playwright-report/
+test-results/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

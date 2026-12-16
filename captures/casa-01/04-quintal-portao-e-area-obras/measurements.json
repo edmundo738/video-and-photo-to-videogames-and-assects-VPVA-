@@ -1,0 +1,26 @@
+{
+  "zone_id": "04-quintal-portao-e-area-obras",
+  "title": "Quintal — Portão, Corredor Lateral e Zona de Obras",
+  "unit": "meters",
+  "status": "pending_physical_measurement",
+  "measurements": [
+    {
+      "id": "gate_width_m",
+      "label": "Largura do vão do portão metálico",
+      "unit": "m",
+      "value": null
+    },
+    {
+      "id": "grille_width_m",
+      "label": "Largura da grade metálica da janela",
+      "unit": "m",
+      "value": null
+    },
+    {
+      "id": "corridor_width_m",
+      "label": "Largura do corredor lateral",
+      "unit": "m",
+      "value": null
+    }
+  ]
+}

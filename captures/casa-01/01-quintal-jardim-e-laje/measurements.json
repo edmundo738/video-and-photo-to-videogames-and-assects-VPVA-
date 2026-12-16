@@ -1,0 +1,26 @@
+{
+  "zone_id": "01-quintal-jardim-e-laje",
+  "title": "Quintal — Jardim, Laje de Betão e Muro",
+  "unit": "meters",
+  "status": "pending_physical_measurement",
+  "measurements": [
+    {
+      "id": "slab_width_m",
+      "label": "Largura da laje de betão",
+      "unit": "m",
+      "value": null
+    },
+    {
+      "id": "slab_length_m",
+      "label": "Comprimento da laje de betão",
+      "unit": "m",
+      "value": null
+    },
+    {
+      "id": "wall_height_m",
+      "label": "Altura do muro exterior",
+      "unit": "m",
+      "value": null
+    }
+  ]
+}
