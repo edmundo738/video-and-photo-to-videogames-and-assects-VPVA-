@@ -1,4 +1,4 @@
-import type { CaptureManifest } from '@vpva/core';
+import type { CaptureManifest, IngestionSummary } from '@vpva/core';
 import {
   VpvaViewport,
   type ActiveBackend,
@@ -37,7 +37,9 @@ export function App() {
     DEFAULT_LAB_SCENE.entities[0]?.id ?? null,
   );
   const [manifest, setManifest] = useState<CaptureManifest | null>(null);
+  const [ingestion, setIngestion] = useState<IngestionSummary | null>(null);
   const [selectedZoneId, setSelectedZoneId] = useState<string>('01-quintal-jardim-e-laje');
+  const [galleryMode, setGalleryMode] = useState<'recon' | 'reference'>('recon');
   const [activePreset, setActivePreset] = useState<CameraPresetId>('perspective');
   const [layers, setLayers] = useState<LayerVisibility>({
     grid: true,
@@ -54,6 +56,15 @@ export function App() {
       })
       .catch(() => {
         // Optional manifest fetch in offline unit mode
+      });
+
+    fetch('/captures/casa-01/ingestion-summary.json')
+      .then((res) => (res.ok ? (res.json() as Promise<IngestionSummary>) : null))
+      .then((data) => {
+        if (data) setIngestion(data);
+      })
+      .catch(() => {
+        // Optional ingestion summary fetch
       });
   }, []);
 
@@ -103,6 +114,11 @@ export function App() {
   const selectedZone = useMemo(
     () => (manifest ? manifest.zones[selectedZoneId] ?? null : null),
     [manifest, selectedZoneId],
+  );
+
+  const selectedZoneIngestion = useMemo(
+    () => (ingestion ? ingestion.zones[selectedZoneId] ?? null : null),
+    [ingestion, selectedZoneId],
   );
 
   const handleSelectEntity = (id: string) => {
@@ -298,16 +314,73 @@ export function App() {
                   <span>Vídeos (Git LFS)</span>
                   <code>{selectedZone.videos_count}</code>
                 </div>
-                {selectedZone.reconstruction_photos[0] && (
+                {selectedZoneIngestion && (
                   <>
-                    <div className="vpva-section-title">Amostra de Captura</div>
-                    <img
-                      className="vpva-thumb"
-                      src={`/captures/casa-01/${selectedZoneId}/${selectedZone.reconstruction_photos[0].file}`}
-                      alt={selectedZone.title}
-                    />
+                    <div className="vpva-section-title">Telemetria M02 (EXIF &amp; Nitidez)</div>
+                    <div className="vpva-kv">
+                      <span>Câmara</span>
+                      <code>{selectedZoneIngestion.camera_models.join(', ') || 'N/D'}</code>
+                    </div>
+                    <div className="vpva-kv">
+                      <span>Distância Focal</span>
+                      <code>
+                        {selectedZoneIngestion.focal_lengths_mm.length > 0
+                          ? `${selectedZoneIngestion.focal_lengths_mm.join(', ')} mm`
+                          : 'N/D'}
+                      </code>
+                    </div>
+                    <div className="vpva-kv">
+                      <span>Laplaciano (Mediana)</span>
+                      <code>{selectedZoneIngestion.sharpness_laplacian.median ?? 'N/D'}</code>
+                    </div>
+                    {selectedZoneIngestion.videos.map((v) => (
+                      <div key={v.file} className="vpva-kv">
+                        <span>{v.file.split('/').pop()}</span>
+                        <code>
+                          {v.width}×{v.height} @ {v.fps}fps ({v.duration_sec}s)
+                        </code>
+                      </div>
+                    ))}
+
+                    <div className="vpva-section-title">
+                      Medições Físicas ({selectedZoneIngestion.measurements.defined}/
+                      {selectedZoneIngestion.measurements.defined + selectedZoneIngestion.measurements.pending})
+                    </div>
+                    {selectedZoneIngestion.measurements.items.map((m) => (
+                      <div key={m.id} className="vpva-kv">
+                        <span>{m.label}</span>
+                        <code>{m.value !== null ? `${m.value} ${m.unit}` : 'pendente'}</code>
+                      </div>
+                    ))}
                   </>
                 )}
+
+                <div className="vpva-section-title">Amostras de Captura</div>
+                <div style={{ display: 'flex', gap: 6, marginBottom: 6 }}>
+                  <button
+                    className={`vpva-btn ${galleryMode === 'recon' ? 'active' : ''}`}
+                    onClick={() => setGalleryMode('recon')}
+                  >
+                    Reconstrução ({selectedZone.reconstruction_photos_count})
+                  </button>
+                  <button
+                    className={`vpva-btn ${galleryMode === 'reference' ? 'active' : ''}`}
+                    onClick={() => setGalleryMode('reference')}
+                  >
+                    Referência QA ({selectedZone.reference_photos_count})
+                  </button>
+                </div>
+                {(galleryMode === 'recon'
+                  ? selectedZone.reconstruction_photos.slice(0, 2)
+                  : selectedZone.reference_photos.slice(0, 2)
+                ).map((photo) => (
+                  <img
+                    key={photo.file}
+                    className="vpva-thumb"
+                    src={`/captures/casa-01/${selectedZoneId}/${photo.file}`}
+                    alt={photo.file}
+                  />
+                ))}
               </>
             ) : selectedEntity ? (
               <>

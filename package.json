@@ -13,8 +13,10 @@
     "build": "npm --workspace=@vpva/editor run build",
     "typecheck": "tsc -b packages/core packages/renderer apps/editor",
     "test": "vitest run",
+    "test:py": "python -m unittest discover -s services/reconstruction -p \"test_*.py\" -v",
     "test:visual": "node tests/visual/m01-viewport.mjs",
-    "validate:dataset": "python services/reconstruction/validate_dataset.py"
+    "validate:dataset": "python services/reconstruction/validate_dataset.py",
+    "ingest:casa-01": "python services/reconstruction/ingest_media.py"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",

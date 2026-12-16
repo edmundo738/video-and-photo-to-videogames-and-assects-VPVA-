@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-16T20:56:16.939Z",
+  "timestamp": "2026-12-16T21:42:14.682Z",
   "executablePath": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
   "runs": {
     "webgl2": {
       "backendPill": "Backend: WebGL 2",
-      "fpsReadout": "60 FPS (16.7 ms) · 188 calls · 75 tris",
+      "fpsReadout": "60 FPS (16.8 ms) · 104 calls · 75 tris",
       "debugState": {
         "backend": "webgl2",
         "cameraPosition": [
@@ -40,7 +40,7 @@
     },
     "auto": {
       "backendPill": "Backend: WebGPU",
-      "fpsReadout": "60 FPS (16.7 ms) · 154 calls · 75 tris",
+      "fpsReadout": "43 FPS (16.6 ms) · 42 calls · 75 tris",
       "debugState": {
         "backend": "webgpu",
         "cameraPosition": [

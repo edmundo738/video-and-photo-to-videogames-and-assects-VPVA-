@@ -116,3 +116,84 @@ export interface CaptureManifest {
   };
   zones: Record<string, CaptureZoneManifest>;
 }
+
+export interface IngestionPhotoExif {
+  make: string | null;
+  model: string | null;
+  focal_length_mm: number | null;
+  focal_length_35mm: number | null;
+  f_number: number | null;
+  exposure_time_s: number | null;
+  iso: number | null;
+  orientation: number | null;
+  datetime_original: string | null;
+}
+
+export interface IngestionPhotoEntry {
+  file: string;
+  bytes: number;
+  width: number;
+  height: number;
+  laplacian_var: number;
+  mean_luma: number;
+  std_luma: number;
+  exif: IngestionPhotoExif;
+}
+
+export interface IngestionVideoEntry {
+  file: string;
+  bytes: number;
+  extracted_keyframes: number;
+  width: number;
+  height: number;
+  fps: number;
+  frame_count: number;
+  duration_sec: number | null;
+  sampled_laplacian_median: number | null;
+  sampled_laplacian_min: number | null;
+  sampled_laplacian_max: number | null;
+}
+
+export interface ZoneMeasurementItem {
+  id: string;
+  label: string;
+  unit: 'm';
+  value: number | null;
+}
+
+export interface IngestionZoneSummary {
+  title: string;
+  environment: 'indoor' | 'outdoor';
+  camera_models: string[];
+  focal_lengths_mm: number[];
+  sharpness_laplacian: {
+    min: number | null;
+    median: number | null;
+    max: number | null;
+  };
+  measurements: {
+    status: string;
+    defined: number;
+    pending: number;
+    items: ZoneMeasurementItem[];
+  };
+  reconstruction_photos: IngestionPhotoEntry[];
+  reference_photos: IngestionPhotoEntry[];
+  videos: IngestionVideoEntry[];
+}
+
+export interface IngestionSummary {
+  schemaVersion: '0.1.0';
+  dataset_id: string;
+  capture_date: string;
+  unit: 'meters';
+  totals: {
+    zones: number;
+    reconstruction_photos: number;
+    reference_photos: number;
+    videos: number;
+    measurements_defined: number;
+    measurements_pending: number;
+  };
+  zones: Record<string, IngestionZoneSummary>;
+}
