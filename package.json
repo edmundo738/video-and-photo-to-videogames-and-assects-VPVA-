@@ -2,11 +2,21 @@
   "name": "vpva",
   "version": "0.1.0",
   "private": true,
+  "type": "module",
   "description": "VPVA — Video, Photo & Audio to Virtual Assets: real-world digital reconstruction and interactive 3D validation platform.",
   "workspaces": [
     "apps/*",
     "packages/*"
   ],
+  "scripts": {
+    "typecheck": "tsc -b packages/core",
+    "test": "vitest run",
+    "validate:dataset": "python services/reconstruction/validate_dataset.py"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.2",
+    "vitest": "^3.1.1"
+  },
   "engines": {
     "node": ">=20.0.0"
   }
