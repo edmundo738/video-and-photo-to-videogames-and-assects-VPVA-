@@ -1,0 +1,83 @@
+{
+  "timestamp": "2026-12-16T20:56:16.939Z",
+  "executablePath": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+  "runs": {
+    "webgl2": {
+      "backendPill": "Backend: WebGL 2",
+      "fpsReadout": "60 FPS (16.7 ms) · 188 calls · 75 tris",
+      "debugState": {
+        "backend": "webgl2",
+        "cameraPosition": [
+          7.5,
+          5.200000000000004,
+          8.499999999999998
+        ],
+        "target": [
+          0,
+          0.8,
+          0
+        ],
+        "layers": {
+          "grid": true,
+          "axes": true,
+          "visual": true,
+          "collision": true
+        },
+        "selectedEntityId": "calibration-cube-1m",
+        "entityCount": 6,
+        "collisionCount": 6
+      },
+      "canvasStats": {
+        "width": 680,
+        "height": 644,
+        "attrWidth": 680,
+        "attrHeight": 644
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedUrls": [],
+      "screenshot": "reports/m01-screenshots/m01-webgl2-perspective.png"
+    },
+    "auto": {
+      "backendPill": "Backend: WebGPU",
+      "fpsReadout": "60 FPS (16.7 ms) · 154 calls · 75 tris",
+      "debugState": {
+        "backend": "webgpu",
+        "cameraPosition": [
+          7.5,
+          5.200000000000004,
+          8.499999999999998
+        ],
+        "target": [
+          0,
+          0.8,
+          0
+        ],
+        "layers": {
+          "grid": true,
+          "axes": true,
+          "visual": true,
+          "collision": true
+        },
+        "selectedEntityId": "calibration-cube-1m",
+        "entityCount": 6,
+        "collisionCount": 6
+      },
+      "canvasStats": {
+        "width": 680,
+        "height": 644,
+        "attrWidth": 680,
+        "attrHeight": 644
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedUrls": [],
+      "screenshot": "reports/m01-screenshots/m01-auto-perspective.png"
+    }
+  },
+  "checks": {
+    "topPlanCameraY": 14,
+    "collisionToggledOff": true,
+    "datasetLoadedInStatusbar": true
+  }
+}

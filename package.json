@@ -9,11 +9,16 @@
     "packages/*"
   ],
   "scripts": {
-    "typecheck": "tsc -b packages/core",
+    "dev": "npm --workspace=@vpva/editor run dev",
+    "build": "npm --workspace=@vpva/editor run build",
+    "typecheck": "tsc -b packages/core packages/renderer apps/editor",
     "test": "vitest run",
+    "test:visual": "node tests/visual/m01-viewport.mjs",
     "validate:dataset": "python services/reconstruction/validate_dataset.py"
   },
   "devDependencies": {
+    "@types/node": "^26.6.12",
+    "playwright": "^1.51.1",
     "typescript": "^5.8.2",
     "vitest": "^3.1.1"
   },
